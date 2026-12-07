@@ -16,9 +16,13 @@
 
 [![PHP](https://img.shields.io/badge/PHP-8.1%2B-777BB4?style=flat-square&logo=php&logoColor=white)](https://www.php.net/)
 [![GD](https://img.shields.io/badge/Extension-GD-38e29b?style=flat-square)](https://www.php.net/manual/en/book.image.php)
-[![Filtros](https://img.shields.io/badge/Filtros-27%20combinables-5ea0ff?style=flat-square)](#-catálogo-de-filtros-27)
-[![Presets](https://img.shields.io/badge/Presets-18%20listos-ffb000?style=flat-square)](#-presets-incluidos)
+[![Filtros](https://img.shields.io/badge/Filtros-27%20combinables-5ea0ff?style=flat-square)](#catálogo-de-filtros-27)
+[![Presets](https://img.shields.io/badge/Presets-18%20listos-ffb000?style=flat-square)](#presets-incluidos)
 [![Licencia: GPL v2](https://img.shields.io/badge/Licencia-GPL%20v2-blue.svg?style=flat-square)](LICENSE)
+
+<br>
+
+<img src="assets/captura.jpg" alt="Captura de pantalla de Stylizer mostrando el combinador de filtros en pipeline y la vista previa" width="100%">
 
 </div>
 
@@ -200,7 +204,8 @@ stylizer/
 ├── LICENSE                    # Licencia GNU GPL v2.0
 ├── assets/
 │   ├── style.css              # Estilos responsivos + 5 temas visuales
-│   └── app.js                 # UI interactiva en vanilla JS (dropzone, pipeline, comparador, paginación)
+│   ├── app.js                 # UI interactiva en vanilla JS (dropzone, pipeline, comparador, paginación)
+│   └── captura.jpg            # Captura de pantalla para el README
 ├── lib/
 │   ├── Catalog.php            # Fuente única de verdad: 27 filtros, parámetros, validación y 18 presets
 │   ├── Engine.php             # Carga segura, EXIF, resize y ejecución secuencial del pipeline
